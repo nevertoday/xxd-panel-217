@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 217｜Bright Digital Mixed-Media Collage: keeps the photo's main subject as a real photographic cut-out and rebuilds the story around it with clipped fragments, hand-drawn doodles, line drawings, paper scraps and labels — cropped, enlarged, floating or offset, often with playful scale tricks such as tiny figures beside a giant subject or lines running over the real object — in bright, clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), with generous warm-white space and loose, naive handwritten lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-217 or asks for photo cut-out collage with doodles, scrapbook or bright mixed-media editorial looks from a photo.",
-  "short_description": "明快数码混合媒介拼贴：把照片主体抠出来，配手绘涂鸦和纸片拼成明快的杂志拼贴",
+  "short_description": "白边抠图·混合媒介拼贴·青旅照片墙：把照片主体抠出来，配手绘涂鸦和纸片拼成明快的杂志拼贴",
   "zh-CN": {
-    "name": "明快数码混合媒介拼贴",
+    "name": "白边抠图·混合媒介拼贴·青旅照片墙",
+    "old_name": "明快数码混合媒介拼贴",
+    "open": "你拍的风景留着白边，贴在浅纸底上。边上黏着纸胶带和便签，有的还钻出个手绘小人。",
+    "points": [
+      {
+        "title": "把花瓣粉借去写大字",
+        "text": "池塘睡莲那张，原图水面深暗，最亮的是粉花。成品借这抹花瓣粉写了顶上大字，又贴了段同色胶带。粉色从顶上大字一路接到花瓣，把字和花扣成了一体。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "蒲公英长得比人高",
+        "text": "暗草丛蒲公英那张，左边贴着一个小人，手里举着一根蒲公英种子，旁边还飘着几根。右边的真花放得比人还高。大小这么一换，随手拍的野草倒像几棵大树。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "拼贴最怕素材铺满还叠做旧滤镜。画面又挤又暗，照片和涂鸦就会打架。舍掉满铺和做旧，留大片暖白底，让照片带白边贴上去。",
+    "trick_prompt": "暖白纸底混合媒介拼贴，主体带白边剪贴、四周留白；配撕边便签、纸胶带、手绘箭头和微缩小人，手写大字取原图亮色。",
+    "when": "主角清楚、背景偏暗的照片：池塘睡莲、暗草丛蒲公英、夜色灯塔。",
     "tagline": "把照片主体抠出来，配上手绘涂鸦和纸片，拼成一张明快的杂志拼贴。",
     "look": "照片主体被抠出来，保留真实的摄影质感，其余用局部剪贴素材、手绘涂鸦、线稿、纸片和标签重新拼贴，可以裁切、放大、悬浮或错位。常有尺度上的小巧思：小人和巨大的主体互动，线稿越过真实物体，手绘结构从照片边缘延伸出去。颜色取照片里最明亮的部分并提亮，如天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉，配大片纯净暖白。文字是松弛稚拙的手写字，写在纸片上或穿插在线条之间，偶尔配一点细瘦的编辑字。",
     "traits": [
