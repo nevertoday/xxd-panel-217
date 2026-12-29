@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 217｜Bright Digital Mixed-Media Collage: keeps the photo's main subject as a real photographic cut-out and rebuilds the story around it with clipped fragments, hand-drawn doodles, line drawings, paper scraps and labels — cropped, enlarged, floating or offset, often with playful scale tricks such as tiny figures beside a giant subject or lines running over the real object — in bright, clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), with generous warm-white space and loose, naive handwritten lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-217 or asks for photo cut-out collage with doodles, scrapbook or bright mixed-media editorial looks from a photo.",
+  "skill_description": "XXD Panel 217｜White-Border Cutout · Mixed-Media Collage · Hostel Photo Wall: keeps the photo's main subject as a real photographic cut-out and rebuilds the story around it with clipped fragments, hand-drawn doodles, line drawings, paper scraps and labels — cropped, enlarged, floating or offset, often with playful scale tricks such as tiny figures beside a giant subject or lines running over the real object — in bright, clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), with generous warm-white space and loose, naive handwritten lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-217 or asks for photo cut-out collage with doodles, scrapbook or bright mixed-media editorial looks from a photo. Formerly Bright Digital Mixed-Media Collage.",
   "short_description": "白边抠图·混合媒介拼贴·青旅照片墙：把照片主体抠出来，配手绘涂鸦和纸片拼成明快的杂志拼贴",
   "zh-CN": {
     "name": "白边抠图·混合媒介拼贴·青旅照片墙",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Bright Digital Mixed-Media Collage",
+    "name": "White-Border Cutout · Mixed-Media Collage · Hostel Photo Wall",
+    "old_name": "Bright Digital Mixed-Media Collage",
+    "open": "Your landscape shots sit on pale paper with their white borders intact. Paper tape and notes cling to the edges, and a little hand-drawn person peeks out from some of them.",
+    "points": [
+      {
+        "title": "Borrow the petal pink for the headline",
+        "text": "In the water-lily image, the pond in the original photo is dark, and the pink flowers are the brightest part. The finished image borrows that petal pink for the big headline at the top, then adds a strip of tape in the same colour. The pink links the headline at the top to the petals below, tying the words and flowers together.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Dandelions taller than a person",
+        "text": "In the image of dandelions in dark grass, a little person is pasted on the left, holding up a dandelion seed on its stalk, with a few more floating nearby. On the right, the real dandelion heads are taller than the person. With the scale turned on its head, weeds from a casual snap start to look like trees.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Collages can go wrong when every bit of material fills the page and an ageing filter is laid over the top. The picture gets crowded and dark, and the photos and doodles start fighting each other. Avoid filling the page or adding an ageing filter; keep a broad warm-white background and paste the photos on with their white borders.",
+    "trick_prompt": "Warm-white paper background, mixed-media collage, main subject cut out with a white border and open space around it; add torn-edge notes, paper tape, hand-drawn arrows and a tiny person, with large handwritten lettering in a bright colour from the original photo.",
+    "when": "Photos with a clear subject and a dark background: pond water lilies, dandelions in dark grass, a lighthouse at night.",
     "tagline": "Cuts out the photo's subject and builds a bright magazine collage around it with doodles and paper scraps.",
     "look": "The main subject is cut out of your photo and keeps its real photographic texture, while clipped fragments, hand-drawn doodles, line drawings, paper scraps and labels are collaged around it, cropped, enlarged, floating or slightly offset. There are often small tricks of scale: tiny figures interacting with a giant subject, lines running across the real object, drawn structures extending past the edge of the photo. Colours come from the brightest parts of the photo and are lifted further, such as sky blue, lake teal, fresh green, warm yellow, coral and peach, set against plenty of clean warm white. Text is loose, slightly clumsy handwriting on paper scraps or between the lines, sometimes paired with a little slim editorial type.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "明るいデジタル混合メディアコラージュ",
-    "tagline": "写真の主役を切り抜き、手描きの落書きや紙片と組み合わせて明るい雑誌風コラージュにします。",
+    "name": "白ふち切り抜き・ミクストメディアコラージュ・宿の写真壁",
+    "old_name": "明るいデジタル混合メディアコラージュ",
+    "open": "撮った風景を白ふち付きで切り抜き、淡い紙の上に貼ります。そばにはマスキングテープやメモがくっつき、ときには手描きの小さな人がひょっこり現れます。",
+    "points": [
+      {
+        "title": "花びらのピンクを大きな文字に",
+        "text": "池の睡蓮の絵では、元の写真の水面は暗く、いちばん明るいのはピンクの花です。できあがった絵では、その花びらの色を上の大きな文字に使い、同じ色のマスキングテープも貼っています。上の文字から花びらへピンクがつながり、文字と花がひとつにまとまって見えます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "人より大きなタンポポ",
+        "text": "暗い草むらのタンポポの絵では、左側に小さな人物が貼られ、手にはタンポポの種を1本掲げています。そばにも同じ種がいくつか浮かび、右側の本物の花は人よりずっと高く描かれています。この大きさの入れ替えで、何気なく撮った野草が大きな木のように見えてきます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "コラージュは素材を敷き詰めたうえに古びた印象のフィルターを重ねると、窮屈で暗くなり、写真と落書きがぶつかります。敷き詰めず、古びた加工もやめて、暖かな白を広く残し、写真には白ふちを付けて貼ります。",
+    "trick_prompt": "生成り色の紙を背景にしたミクストメディアのコラージュ。主役は白ふち付きの切り抜きで、周囲に余白を残す。破れた縁のメモ、マスキングテープ、手描きの矢印、小さな人物を添える。大きな手書き文字には元の写真の明るい色を使う。",
+    "when": "主役がはっきりしていて背景が暗めの写真に。池の睡蓮、暗い草むらのタンポポ、夜の灯台など。",
+    "tagline": "写真の主役を切り抜き、手描きの落書きや紙片を添えて、明るい雑誌風コラージュに仕上げます。",
     "look": "写真の主役を切り抜き、本物の写真の質感を残します。まわりには切り取った素材、手描きの落書き、線画、紙片、ラベルをコラージュし、切ったり、拡大したり、浮かせたり、ずらしたりします。小さな人物が大きな主役と関わる、線画が本物の物の上を横切る、手描きの構造が写真の縁から伸びるといった、スケールの遊びがよく入ります。色は写真のいちばん明るい部分から取ってさらに明るくし、空色、湖の青緑、若草色、暖かい黄、コーラル、ピーチなどを、たっぷりの暖かな白と合わせます。文字はゆるく素朴な手書きで、紙片の上や線のあいだに書かれ、細身の編集書体が少し添えられることもあります。",
     "traits": [
       "写真の切り抜きコラージュ",
       "手描きの落書き",
-      "スケールのずらし",
-      "明るく癒やされる色",
+      "大きさをずらした表現",
+      "明るく晴れやかな色",
       "手書き文字"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "밝은 디지털 혼합 매체 콜라주",
-    "tagline": "사진의 주인공을 오려내 손그림 낙서와 종이 조각을 더해 밝은 잡지풍 콜라주로 만듭니다.",
+    "name": "흰 테두리 컷아웃 · 혼합 매체 콜라주 · 호스텔 사진 벽",
+    "old_name": "밝은 디지털 혼합 매체 콜라주",
+    "open": "직접 찍은 풍경 사진에 하얀 테두리를 남겨 옅은 종이 바탕에 붙여요. 가장자리에는 종이테이프와 메모지가 붙어 있고, 그중에는 손그림 인물이 살짝 튀어나온 것도 있어요.",
+    "points": [
+      {
+        "title": "꽃잎의 분홍빛을 빌려 쓴 큰 글씨",
+        "text": "연못 수련 그림은 원본 사진의 수면이 짙고 어두워요. 가장 밝은 건 분홍 꽃이에요. 완성된 그림은 그 꽃잎 색을 빌려 위쪽에 큰 글씨를 쓰고, 같은 색 테이프도 붙였어요. 위쪽 큰 글씨에서 꽃잎까지 분홍빛이 이어져 글씨와 꽃이 한 덩어리처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "사람보다 크게 자란 민들레",
+        "text": "어두운 풀숲의 민들레 그림은 왼쪽에 작은 사람이 붙어 있고, 손에는 민들레 씨앗 한 가닥을 들고 있어요. 옆에는 씨앗 몇 개가 떠다녀요. 오른쪽의 민들레는 사람보다 훨씬 크게 배치했어요. 이렇게 크기를 바꾸니 평범한 들풀이 커다란 나무 몇 그루처럼 보여요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "콜라주는 소재를 화면 가득 깔고 낡은 느낌 필터까지 겹치면 답답하고 어두워져 사진과 낙서가 서로 부딪혀요. 화면을 꽉 채우거나 낡은 느낌을 더하지 말고, 따뜻한 흰 바탕을 넓게 남겨 사진에 흰 테두리를 두르고 붙여요.",
+    "trick_prompt": "따뜻한 흰 종이 바탕의 혼합 매체 콜라주, 주인공은 흰 테두리를 두른 오려 붙인 이미지로 배치하고 주변에 여백 남기기; 찢어진 가장자리의 메모지, 종이테이프, 손그림 화살표와 작은 인물 추가, 손글씨 큰 글자는 원본 사진의 밝은 색 사용.",
+    "when": "주인공이 뚜렷하고 배경이 어두운 사진: 연못 수련, 어두운 풀숲의 민들레, 밤의 등대.",
+    "tagline": "사진 속 주된 대상을 오려내 손그림 낙서와 종이 조각을 더해 산뜻한 잡지풍 콜라주로 완성해요.",
     "look": "사진의 주인공을 오려내 실제 사진의 질감을 그대로 남기고, 주변은 잘라낸 소재, 손그림 낙서, 선화, 종이 조각, 라벨로 다시 콜라주하며 자르고 키우고 띄우고 어긋나게 둡니다. 작은 인물이 거대한 주인공과 어울리거나, 선화가 실제 사물을 가로지르거나, 손으로 그린 구조가 사진 가장자리 밖으로 뻗어 나가는 식의 크기 장난이 자주 들어갑니다. 색은 사진에서 가장 밝은 부분을 골라 더 밝게 다듬은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 산호색, 복숭아색이며, 넓은 깨끗한 웜화이트와 함께 씁니다. 글자는 느슨하고 서툰 손글씨로 종이 조각 위나 선 사이에 쓰고, 가는 편집 서체를 조금 곁들이기도 합니다.",
     "traits": [
-      "사진 오려내기 콜라주",
+      "사진 오려 붙인 콜라주",
       "손그림 낙서",
-      "크기 어긋남",
-      "밝고 산뜻한 색",
+      "크기 차이를 과장한 배치",
+      "밝고 편안한 색감",
       "손글씨"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "كولاج رقمي مشرق متعدد الوسائط",
-    "tagline": "يقصّ العنصر الرئيسي من الصورة ويبني حوله كولاجاً مشرقاً بأسلوب المجلات من رسوم عفوية وقصاصات ورق.",
+    "name": "قصّ بحافة بيضاء · كولاج بوسائط مختلطة · جدار صور النُّزل",
+    "old_name": "كولاج رقمي مشرق متعدد الوسائط",
+    "open": "تُترك حول صور المناظر التي تلتقطها حافة بيضاء، ثم تُلصق على خلفية ورقية فاتحة. وعلى أطرافها شريط ورقي وملاحظات لاصقة، وقد يطلّ منها شخص صغير مرسوم باليد.",
+    "points": [
+      {
+        "title": "وردي البتلات يكتب العنوان",
+        "text": "في صورة زنابق الماء، يبدو سطح البركة في الصورة الأصلية داكناً، والزهور الوردية هي الأشد سطوعاً. استعار العمل لون البتلات لكتابة عنوان كبير في الأعلى، وأضاف قطعة شريط باللون نفسه. يمتد الوردي من العنوان العلوي إلى البتلات، فيربط الكتابة بالزهور كأنهما شكل واحد.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "الهندباء أطول من الشخص",
+        "text": "في صورة الهندباء بين الأعشاب الداكنة، تظهر على اليسار شخصية صغيرة ترفع بذرة هندباء واحدة، وتتناثر قربها بضع بذور. أما الأزهار الحقيقية على اليمين، فتبدو أطول من الشخص. بهذا التبديل في الأحجام، تبدو الأعشاب التي صُوّرت بلا تكلّف كأنها أشجار ضخمة.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "أكثر ما يفسد الكولاج أن تملأ المواد الورقة كلها ثم يُضاف فوقها مرشح يجعلها تبدو قديمة. عندها يزدحم المشهد ويعتم، فتتنازع الصور والرسوم. تجنّب ملء الورقة وتجنّب مرشح القِدم، واترك مساحة واسعة من الورق الأبيض الدافئ، ثم ألصق الصور بحوافّها البيضاء.",
+    "trick_prompt": "كولاج بوسائط مختلطة على خلفية من ورق أبيض دافئ، قصاصات فوتوغرافية رئيسية بحواف بيضاء وهوامش واسعة؛ أضف ملاحظات ممزقة الحواف، وشريطاً ورقياً، وأسهماً مرسومة باليد، وشخصيات صغيرة جداً، واكتب كلمات كبيرة بخط اليد بلون ساطع من الصورة الأصلية.",
+    "when": "للصور التي يكون موضوعها واضحاً وخلفيتها داكنة: زنابق ماء في بركة، أو هندباء بين أعشاب داكنة، أو منارة في الليل.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى قصاصة، ويحيط بها برسوم يدوية عفوية وقطع ورق ليصنع كولاجاً مشرقاً بأسلوب المجلات.",
     "look": "يُقصّ العنصر الرئيسي من صورتك ويحتفظ بملمسه الفوتوغرافي الحقيقي، وتُلصق حوله مقتطفات مقصوصة ورسوم يدوية عفوية وخطوط وقصاصات ورق وملصقات صغيرة، مقتطعة أو مكبّرة أو طافية أو منزاحة قليلاً. وكثيراً ما تظهر ألعاب مرحة بالمقياس: أشخاص صغار يتفاعلون مع عنصر ضخم، أو خطوط تعبر فوق الشيء الحقيقي، أو بنى مرسومة تمتد خارج حافة الصورة. تُؤخذ الألوان من أكثر أجزاء الصورة إشراقاً وتُفتّح أكثر، مثل أزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الدافئ والمرجاني والخوخي، مع مساحات واسعة من الأبيض الدافئ النقي. والنص خط يد عفوي مرتخٍ على القصاصات أو بين الخطوط، وقد يرافقه قليل من خط تحريري رفيع.",
     "traits": [
-      "كولاج بقصاصات الصور",
-      "رسوم يدوية عفوية",
-      "تلاعب بالمقياس",
-      "ألوان مشرقة مبهجة",
-      "خط يد"
+      "كولاج بقصّ الصور",
+      "رسوم عفوية مرسومة باليد",
+      "تفاوت مرح في الأحجام",
+      "ألوان مبهجة ومشرقة",
+      "كتابة بخط اليد"
     ],
     "good": [
       "صور يمكن قصّ عنصرها بوضوح: شخص، كلب، فنجان قهوة، دراجة",

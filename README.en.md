@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 217｜Bright Digital Mixed-Media Collage
+# XXD Panel 217｜White-Border Cutout · Mixed-Media Collage · Hostel Photo Wall
 
 **Cuts out the photo's subject and builds a bright magazine collage around it with doodles and paper scraps.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Your landscape shots sit on pale paper with their white borders intact. Paper tape and notes cling to the edges, and a little hand-drawn person peeks out from some of them.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Borrow the petal pink for the headline"><br><strong>Borrow the petal pink for the headline</strong><br>In the water-lily image, the pond in the original photo is dark, and the pink flowers are the brightest part. The finished image borrows that petal pink for the big headline at the top, then adds a strip of tape in the same colour. The pink links the headline at the top to the petals below, tying the words and flowers together.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Dandelions taller than a person"><br><strong>Dandelions taller than a person</strong><br>In the image of dandelions in dark grass, a little person is pasted on the left, holding up a dandelion seed on its stalk, with a few more floating nearby. On the right, the real dandelion heads are taller than the person. With the scale turned on its head, weeds from a casual snap start to look like trees.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Collages can go wrong when every bit of material fills the page and an ageing filter is laid over the top. The picture gets crowded and dark, and the photos and doodles start fighting each other. Avoid filling the page or adding an ageing filter; keep a broad warm-white background and paste the photos on with their white borders.
+
+Copy this line:
+
+> Warm-white paper background, mixed-media collage, main subject cut out with a white border and open space around it; add torn-edge notes, paper tape, hand-drawn arrows and a tiny person, with large handwritten lettering in a bright colour from the original photo.
+
+**When to use it:** Photos with a clear subject and a dark background: pond water lilies, dandelions in dark grass, a lighthouse at night.
+
+**Formerly:** Bright Digital Mixed-Media Collage<br>**Keywords:** Photo cut-out collage · Hand-drawn doodles · Playful scale shifts · Bright cheerful colour · Handwritten lettering
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 217 prompt.
 
-- **What it looks like:** The main subject is cut out of your photo and keeps its real photographic texture, while clipped fragments, hand-drawn doodles, line drawings, paper scraps and labels are collaged around it, cropped, enlarged, floating or slightly offset. There are often small tricks of scale: tiny figures interacting with a giant subject, lines running across the real object, drawn structures extending past the edge of the photo. Colours come from the brightest parts of the photo and are lifted further, such as sky blue, lake teal, fresh green, warm yellow, coral and peach, set against plenty of clean warm white. Text is loose, slightly clumsy handwriting on paper scraps or between the lines, sometimes paired with a little slim editorial type.
-- **Keywords:** Photo cut-out collage · Hand-drawn doodles · Playful scale shifts · Bright cheerful colour · Handwritten lettering
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
